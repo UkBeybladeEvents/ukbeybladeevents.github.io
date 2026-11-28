@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-ultimate-blader-showdown-mk-adults@ukbeybladeevents.github.io
+DTSTAMP:20261128T230438Z
+DTSTART:20270110T130000
+DTEND:20270110T170000
+SUMMARY:Ultimate Blader Showdown MK · Adults
+LOCATION:Newport Pagnell\, Players Paradice\, 19 St John Street
+DESCRIPTION:Tickets and details: https://form.jotform.com/263313009446048\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://form.jotform.com/263313009446048
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Ultimate Blader Showdown MK · Adults tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
