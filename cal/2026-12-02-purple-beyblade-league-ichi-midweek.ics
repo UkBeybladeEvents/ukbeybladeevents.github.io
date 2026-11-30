@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261202-purple-beyblade-league-ichi-midweek@ukbeybladeevents.github.io
+DTSTAMP:20261130T193902Z
+DTSTART:20261202T170000
+DTEND:20261202T210000
+SUMMARY:Purple Beyblade League · Ichi Midweek
+LOCATION:London\, Ichibang TCG\, 198–200 Earls Court Road
+DESCRIPTION:Tickets and details: https://challonge.com/Ichimidi\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/Ichimidi
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Purple Beyblade League · Ichi Midweek tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
