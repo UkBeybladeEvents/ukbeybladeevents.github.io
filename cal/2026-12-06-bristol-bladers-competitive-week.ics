@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261206-bristol-bladers-competitive-week@ukbeybladeevents.github.io
+DTSTAMP:20261202T100243Z
+DTSTART:20261206T120000
+DTEND:20261206T160000
+SUMMARY:Bristol Bladers · Competitive Week
+LOCATION:Bristol\, Shredenhams\, The Horsefair
+DESCRIPTION:Tickets and details: https://www.instagram.com/bristolbeyblade/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.instagram.com/bristolbeyblade/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Bristol Bladers · Competitive Week tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
