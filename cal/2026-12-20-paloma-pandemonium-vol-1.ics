@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//UK Beyblade Events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20261220-paloma-pandemonium-vol-1-week-2@ukbeybladeevents.github.io
-DTSTAMP:20261203T183004Z
+UID:20261220-paloma-pandemonium-vol-1@ukbeybladeevents.github.io
+DTSTAMP:20261203T183015Z
 DTSTART:20261220T140000
 DTEND:20261220T180000
-SUMMARY:Paloma Pandemonium Vol. 1 · Week 2
+SUMMARY:Paloma Pandemonium Vol. 1
 LOCATION:London\, Paloma Chelsea\, 92b Old Brompton Rd\, South Kensington
 DESCRIPTION:Tickets and details: https://www.beybladex.london/store/cat_1837653-Event-Tickets.html\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
 URL:https://www.beybladex.london/store/cat_1837653-Event-Tickets.html
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Paloma Pandemonium Vol. 1 · Week 2 tomorrow
+DESCRIPTION:Paloma Pandemonium Vol. 1 tomorrow
 END:VALARM
 END:VEVENT
 END:VCALENDAR
