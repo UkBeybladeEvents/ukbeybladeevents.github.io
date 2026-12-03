@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261213-bbxc-x-mas-christmas-tournament@ukbeybladeevents.github.io
+DTSTAMP:20261203T072912Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BBXC X-MAS · Christmas Tournament
+LOCATION:Brighton\, Venue TBC
+DESCRIPTION:Tickets and details: https://challonge.com/nstg8c5g\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/nstg8c5g
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:BBXC X-MAS · Christmas Tournament tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261210-beyblade-x-swindon-festive-frenzy@ukbeybladeevents.github.io
+DTSTAMP:20261203T072912Z
+DTSTART:20261210T183000
+DTEND:20261210T223000
+SUMMARY:Beyblade X Swindon · Festive Frenzy
+LOCATION:Swindon
+DESCRIPTION:Tickets and details: https://challonge.com/BBXSwindon_1012\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/BBXSwindon_1012
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Beyblade X Swindon · Festive Frenzy tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
