@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261205-purple-beyblade-league-purple-ichi-2@ukbeybladeevents.github.io
+DTSTAMP:20261203T182734Z
+DTSTART:20261205T130000
+DTEND:20261205T170000
+SUMMARY:Purple Beyblade League · Purple Ichi 2
+LOCATION:London\, Ichibang TCG\, 198–200 Earls Court Road
+DESCRIPTION:Tickets and details: https://challonge.com/tournaments/signup/LkSEU438Hh\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/tournaments/signup/LkSEU438Hh
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Purple Beyblade League · Purple Ichi 2 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
