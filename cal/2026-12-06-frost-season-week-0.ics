@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261206-frost-season-week-0@ukbeybladeevents.github.io
+DTSTAMP:20261206T072523Z
+DTSTART:20261206T140000
+DTEND:20261206T180000
+SUMMARY:Frost Season · Week 0
+LOCATION:London\, Kiju Coffee House\, V12 Patcham Terrace\, Battersea
+DESCRIPTION:Tickets and details: https://www.beybladex.london/store/prod_8408531-Frost-Season-Week-0-061226.html\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.beybladex.london/store/prod_8408531-Frost-Season-Week-0-061226.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Frost Season · Week 0 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
