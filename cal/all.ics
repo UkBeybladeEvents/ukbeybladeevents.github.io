@@ -6,98 +6,8 @@ X-WR-CALNAME:UK Beyblade Events
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:20261206-beyblade-battle-tournament-stevenage@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
-DTSTART:20261206T100000
-DTEND:20261206T140000
-SUMMARY:Beyblade Battle Tournament · Stevenage
-LOCATION:Stevenage\, Lost Ark Games\, 29 Market Place
-DESCRIPTION:Tickets and details: https://www.eventbrite.co.uk/e/beyblade-battle-tournament-stevenage-tickets-2004962481755\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://www.eventbrite.co.uk/e/beyblade-battle-tournament-stevenage-tickets-2004962481755
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Beyblade Battle Tournament · Stevenage tomorrow
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-the-monarx-accession@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
-DTSTART:20261206T120000
-DTEND:20261206T160000
-SUMMARY:The MonarX: Accession
-LOCATION:Huddersfield\, Red Sun Collectables
-DESCRIPTION:Tickets and details: https://redsuncollectables.com/products/event-beyblade-x-tournament-the-monarx-accession\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://redsuncollectables.com/products/event-beyblade-x-tournament-the-monarx-accession
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:The MonarX: Accession tomorrow
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-spring-roll-x-beyblade-meet-eat@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
-DTSTART:20261206T130000
-DTEND:20261206T170000
-SUMMARY:Spring Roll X · Beyblade Meet & Eat
-LOCATION:Hull\, Hong Kong Station\, Cottingham Rd
-DESCRIPTION:Tickets and details: https://www.instagram.com/shayd_beyblade/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://www.instagram.com/shayd_beyblade/
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Spring Roll X · Beyblade Meet & Eat tomorrow
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-gears-kids-league@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
-DTSTART:20261206T110000
-DTEND:20261206T150000
-SUMMARY:GEARS Kids League
-LOCATION:London\, V12 Patcham Terrace\, Battersea
-DESCRIPTION:Tickets and details: https://www.beybladex.london/store/prod_8369262-GEARS-Kids-League-061226.html\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://www.beybladex.london/store/prod_8369262-GEARS-Kids-League-061226.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:GEARS Kids League tomorrow
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-bristol-bladers-competitive-week@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
-DTSTART:20261206T120000
-DTEND:20261206T160000
-SUMMARY:Bristol Bladers · Competitive Week
-LOCATION:Bristol\, Shredenhams\, The Horsefair
-DESCRIPTION:Tickets and details: https://www.instagram.com/bristolbeyblade/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://www.instagram.com/bristolbeyblade/
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Bristol Bladers · Competitive Week tomorrow
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-frost-season-week-0@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
-DTSTART:20261206T140000
-DTEND:20261206T180000
-SUMMARY:Frost Season · Week 0
-LOCATION:London\, Kiju Coffee House\, V12 Patcham Terrace\, Battersea
-DESCRIPTION:Tickets and details: https://www.beybladex.london/store/prod_8408531-Frost-Season-Week-0-061226.html\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://www.beybladex.london/store/prod_8408531-Frost-Season-Week-0-061226.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Frost Season · Week 0 tomorrow
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:20261210-beyblade-x-swindon-festive-frenzy@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART:20261210T183000
 DTEND:20261210T223000
 SUMMARY:Beyblade X Swindon · Festive Frenzy
@@ -111,8 +21,23 @@ DESCRIPTION:Beyblade X Swindon · Festive Frenzy tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:20261211-steel-city-spinners-pok-mon-battle@ukbeybladeevents.github.io
+DTSTAMP:20261207T072748Z
+DTSTART:20261211T190000
+DTEND:20261211T230000
+SUMMARY:Steel City Spinners · Pokémon Battle
+LOCATION:Sheffield
+DESCRIPTION:Tickets and details: https://challonge.com/cp88iwql\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/cp88iwql
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Steel City Spinners · Pokémon Battle tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:20261212-inazuma-at-rng-beyblade-x-scotland@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART:20261212T120000
 DTEND:20261212T160000
 SUMMARY:Inazuma at RNG · Beyblade X Scotland
@@ -127,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212-happy-blademass-wrexham@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART:20261212T120000
 DTEND:20261212T160000
 SUMMARY:Happy Blademass · Wrexham
@@ -142,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212-dojo-battle-the-four-kings-challenge-ii@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART:20261212T143000
 DTEND:20261212T183000
 SUMMARY:Dojo Battle: The Four Kings Challenge II
@@ -157,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213-bbxc-x-mas-christmas-tournament@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:BBXC X-MAS · Christmas Tournament
@@ -172,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213-paloma-pandemonium-vol-1@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART:20261213T140000
 DTEND:20261213T180000
 SUMMARY:Paloma Pandemonium Vol. 1
@@ -187,9 +112,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219-croydonia-11-tag-team-battle@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261207T072748Z
+DTSTART:20261219T120000
+DTEND:20261219T160000
 SUMMARY:Croydonia 11 · Tag Team Battle
 LOCATION:Wallington\, The Scout Hall\, 24A Guy Road
 DESCRIPTION:Tickets and details: https://challonge.com/tournaments/signup/pgO0pxqBd0\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
@@ -201,23 +126,38 @@ DESCRIPTION:Croydonia 11 · Tag Team Battle tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261220-paloma-pandemonium-vol-1@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+UID:20261220-paloma-pandemonium-vol-2@ukbeybladeevents.github.io
+DTSTAMP:20261207T072748Z
 DTSTART:20261220T140000
 DTEND:20261220T180000
-SUMMARY:Paloma Pandemonium Vol. 1
+SUMMARY:Paloma Pandemonium Vol. 2
 LOCATION:London\, Paloma Chelsea\, 92b Old Brompton Rd\, South Kensington
 DESCRIPTION:Tickets and details: https://www.beybladex.london/store/cat_1837653-Event-Tickets.html\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
 URL:https://www.beybladex.london/store/cat_1837653-Event-Tickets.html
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:Paloma Pandemonium Vol. 1 tomorrow
+DESCRIPTION:Paloma Pandemonium Vol. 2 tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-kingofbraves-x-leamington-spa-beyblade@ukbeybladeevents.github.io
+DTSTAMP:20261207T072748Z
+DTSTART:20261220T133000
+DTEND:20261220T173000
+SUMMARY:KingOfBraves x Leamington Spa Beyblade
+LOCATION:Manchester\, The Klondyke\, 1 Burnage Range
+DESCRIPTION:Tickets and details: https://braves.challonge.com/h750vhlt\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://braves.challonge.com/h750vhlt
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:KingOfBraves x Leamington Spa Beyblade tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-kids@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART:20270110T103000
 DTEND:20270110T143000
 SUMMARY:Ultimate Blader Showdown MK · Kids
@@ -232,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-adults@ukbeybladeevents.github.io
-DTSTAMP:20261206T080831Z
+DTSTAMP:20261207T072748Z
 DTSTART:20270110T130000
 DTEND:20270110T170000
 SUMMARY:Ultimate Blader Showdown MK · Adults

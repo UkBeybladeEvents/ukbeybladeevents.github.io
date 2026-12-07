@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261211-steel-city-spinners-pok-mon-battle@ukbeybladeevents.github.io
+DTSTAMP:20261207T072748Z
+DTSTART:20261211T190000
+DTEND:20261211T230000
+SUMMARY:Steel City Spinners · Pokémon Battle
+LOCATION:Sheffield
+DESCRIPTION:Tickets and details: https://challonge.com/cp88iwql\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/cp88iwql
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Steel City Spinners · Pokémon Battle tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261220-kingofbraves-x-leamington-spa-beyblade@ukbeybladeevents.github.io
+DTSTAMP:20261207T072748Z
+DTSTART:20261220T133000
+DTEND:20261220T173000
+SUMMARY:KingOfBraves x Leamington Spa Beyblade
+LOCATION:Manchester\, The Klondyke\, 1 Burnage Range
+DESCRIPTION:Tickets and details: https://braves.challonge.com/h750vhlt\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://braves.challonge.com/h750vhlt
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:KingOfBraves x Leamington Spa Beyblade tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
