@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Running a Beyblade X event in the UK? Send us the details to get it listed on UK Beyblade Events.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UK Beyblade Events">
+<meta property="og:title" content="Submit an event · UK Beyblade Events">
+<meta property="og:description" content="Running a Beyblade X event in the UK? Send us the details to get it listed.">
+<meta property="og:url" content="https://ukbeybladeevents.github.io/submit.html">
+<meta property="og:image" content="https://ukbeybladeevents.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Submit an event · UK Beyblade Events</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
+<style>
+html{-webkit-text-size-adjust:100%}*{box-sizing:border-box}body{margin:0}[hidden]{display:none!important}
+:root{
+  --bg:#F3F5FA; --surface:#FFFFFF; --ink:#0B1B3F; --muted:#4A5675; --line:#D9DFEC;
+  --accent:#C8102E; --accent-ink:#FFFFFF; --chip:#E8ECF5;
+  --display:'Archivo Black','Arial Black',Impact,sans-serif;
+  --body:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0B1B3F; --surface:#16295A; --ink:#FFFFFF; --muted:#C9D3EA; --line:#2A3F73;
+  --accent:#E63946; --accent-ink:#FFFFFF; --chip:#22397A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B1B3F; --surface:#16295A; --ink:#FFFFFF; --muted:#C9D3EA; --line:#2A3F73;
+  --accent:#E63946; --accent-ink:#FFFFFF; --chip:#22397A; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 40px;display:flex;flex-direction:column;gap:22px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top img{border-radius:12px;display:block}
+.back{color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface)}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase}
+h1{font-family:var(--display);font-size:clamp(32px,9vw,44px);line-height:.95;margin:6px 0 0;letter-spacing:-.01em}
+.lede{margin:10px 0 0;color:var(--muted)}
+form{display:flex;flex-direction:column;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px}
+label .opt{font-weight:600;color:var(--muted)}
+label small{font-weight:400;color:var(--muted);font-size:13px}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%;-webkit-appearance:none;appearance:none}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--ink)}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:var(--accent)}
+.err{color:var(--accent);font-weight:600;font-size:13px}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:600}
+.check input{width:22px;min-height:22px;height:22px;padding:0;margin:1px 0 0;flex:none;border-radius:6px;accent-color:var(--accent);-webkit-appearance:checkbox;appearance:auto}
+.go{font:inherit;font-weight:700;font-size:16px;min-height:52px;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+.note{background:var(--chip);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--ink)}
+.done{display:flex;flex-direction:column;gap:14px;background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:18px}
+.done h2{font-family:var(--display);font-size:26px;line-height:1;margin:0}
+.steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:16px;border:0;font-family:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;background:var(--bg);border-radius:12px;padding:12px 14px;margin:0;user-select:all;-webkit-user-select:all}
+.copied{color:var(--muted);font-size:13px;margin:-6px 0 0}
+footer{color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+footer strong{color:var(--ink)}
+@media (max-width:380px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="top">
+      <a href="./"><img src="apple-touch-icon.png" alt="UK Beyblade Events home" width="52" height="52"></a>
+      <a class="back" href="./">← All events</a>
+    </div>
+    <div class="eyebrow" style="margin-top:18px">Organisers</div>
+    <h1>Submit an event</h1>
+    <p class="lede">Running a Beyblade X event in the UK? Fill this in and send it to us. It's free, and we check every event before it goes on the site.</p>
+  </header>
+
+  <form id="f" novalidate>
+    <label>Event name<input name="name" required autocomplete="off" placeholder="e.g. Croydonia 12"></label>
+    <div class="row">
+      <label>Date<input name="date" type="date" required></label>
+      <label>Start time<input name="time" type="time" required></label>
+    </div>
+    <div class="row">
+      <label>Town or city<input name="city" required placeholder="e.g. Leeds"></label>
+      <label>Postcode<input name="postcode" required autocapitalize="characters" placeholder="e.g. LS1 4AP"></label>
+    </div>
+    <label>Venue and address<input name="venue" required placeholder="e.g. The Games Room, 12 High Street"></label>
+    <label>Price <small>Entry price, or "Free"</small><input name="price" required placeholder="e.g. £10, £12 on the day"></label>
+    <label>Ticket or sign-up link <small>Challonge, Eventbrite, your shop or your Instagram post</small><input name="link" type="url" inputmode="url" required placeholder="https://"></label>
+    <label>Organiser's Instagram <span class="opt">(optional)</span><input name="ig" autocapitalize="off" autocomplete="off" placeholder="@yourhandle"></label>
+    <label>Anything else? <span class="opt">(optional)</span><small>Format, stadium, ranked or not, age groups, cap on players…</small><textarea name="extra" placeholder="e.g. 3on3, BX-10, WBO ranked, under-16s with an adult"></textarea></label>
+    <label class="check"><input type="checkbox" name="ok" required><span>I'm the organiser, or I have their permission to share this event.</span></label>
+    <div class="err" id="err" role="alert" hidden></div>
+    <button class="go" type="submit">Get my message ready</button>
+    <div class="note">Nothing is sent from this page. Next, you'll copy the details and paste them into an Instagram DM to <strong>@ukbeybladeevents</strong>.</div>
+  </form>
+
+  <section class="done" id="done" hidden aria-live="polite">
+    <h2>Nearly there</h2>
+    <ol class="steps">
+      <li>Tap <strong>Copy details</strong>.</li>
+      <li>Tap <strong>Open Instagram DM</strong>.</li>
+      <li>Paste into the chat and send.</li>
+    </ol>
+    <pre id="msg"></pre>
+    <button class="btn" type="button" id="copy">Copy details</button>
+    <p class="copied" id="copied" hidden>Copied. Now open Instagram and paste.</p>
+    <a class="btn" id="dm" href="https://ig.me/m/ukbeybladeevents" target="_blank" rel="noopener">Open Instagram DM</a>
+    <button class="btn alt" type="button" id="edit">Edit details</button>
+  </section>
+
+  <footer>
+    <div><strong>How listing works:</strong> we check the details against your own page (Challonge, Eventbrite, shop or Instagram) before anything goes up. We don't list events that ask for bank transfers to an individual, or that have no venue or organiser page.</div>
+    <div>Fan-run · not affiliated with Takara Tomy or Hasbro</div>
+  </footer>
+</div>
+<script>
+(function(){
+  var f=document.getElementById('f'), done=document.getElementById('done'), msg=document.getElementById('msg'),
+      err=document.getElementById('err'), copied=document.getElementById('copied');
+  var DAY=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var today=new Date(); today.setHours(0,0,0,0);
+  var pad=function(n){return (n<10?'0':'')+n};
+  f.date.min=today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
+  function niceTime(t){var p=t.split(':'),h=+p[0],m=p[1],s=h>=12?'pm':'am';h=h%12||12;return h+(m==='00'?'':':'+m)+s}
+  function niceDate(d){var p=d.split('-'),x=new Date(+p[0],+p[1]-1,+p[2]);return DAY[x.getDay()]+' '+x.getDate()+' '+MON[x.getMonth()]+' '+x.getFullYear()}
+  function bad(el,text){el.setAttribute('aria-invalid','true');err.textContent=text;err.hidden=false;el.focus();return false}
+  function check(){
+    [].forEach.call(f.querySelectorAll('[aria-invalid]'),function(e){e.removeAttribute('aria-invalid')});
+    err.hidden=true;
+    var order=['name','date','time','city','postcode','venue','price','link'];
+    for(var i=0;i<order.length;i++){var el=f[order[i]];if(!el.value.trim())return bad(el,'Please fill in every box that isn\'t marked optional.')}
+    var p=f.date.value.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);
+    if(d<today)return bad(f.date,'That date has already passed.');
+    if(!/^https?:\/\/\S+\.\S+/i.test(f.link.value.trim()))return bad(f.link,'Please paste a full link starting with https://');
+    if(!f.ok.checked){f.ok.focus();err.textContent='Please tick the box to confirm you can share this event.';err.hidden=false;return false}
+    return true;
+  }
+  function build(){
+    var v=function(n){return f[n].value.trim()};
+    var ig=v('ig'); if(ig&&ig.charAt(0)!=='@'&&!/^https?:/i.test(ig))ig='@'+ig;
+    var lines=['📥 EVENT SUBMISSION',
+      'Event: '+v('name'),
+      'Date: '+niceDate(v('date')),
+      'Start: '+niceTime(v('time')),
+      'Where: '+v('venue')+', '+v('city')+', '+v('postcode').toUpperCase(),
+      'Price: '+v('price'),
+      'Link: '+v('link')];
+    if(ig)lines.push('Organiser: '+ig);
+    if(v('extra'))lines.push('Details: '+v('extra').replace(/\s*\n\s*/g,' · '));
+    lines.push('(Sent from ukbeybladeevents.github.io/submit)');
+    return lines.join('\n');
+  }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!check())return;
+    msg.textContent=build();
+    f.hidden=true; done.hidden=false; copied.hidden=true;
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  document.getElementById('copy').addEventListener('click',function(){
+    var t=msg.textContent, ok=function(){copied.hidden=false};
+    function fallback(){
+      var r=document.createRange();r.selectNodeContents(msg);var s=getSelection();s.removeAllRanges();s.addRange(r);
+      try{if(document.execCommand('copy'))ok();else copied.textContent='Press and hold the text above to copy it.',copied.hidden=false}catch(x){copied.textContent='Press and hold the text above to copy it.';copied.hidden=false}
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fallback);else fallback();
+  });
+  document.getElementById('edit').addEventListener('click',function(){done.hidden=true;f.hidden=false});
+})();
+</script>
+</body>
+</html>
