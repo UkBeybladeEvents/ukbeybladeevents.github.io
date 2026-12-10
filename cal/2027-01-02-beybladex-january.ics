@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270102-beybladex-january@ukbeybladeevents.github.io
+DTSTAMP:20261210T072931Z
+DTSTART:20270102T123000
+DTEND:20270102T163000
+SUMMARY:BeybladeX January
+LOCATION:Nottingham\, Underworld Games
+DESCRIPTION:Tickets and details: https://underworldgames.co.uk/events/beybladex-january\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://underworldgames.co.uk/events/beybladex-january
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:BeybladeX January tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

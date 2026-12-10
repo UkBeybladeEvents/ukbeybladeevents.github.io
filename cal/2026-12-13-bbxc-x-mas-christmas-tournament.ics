@@ -4,11 +4,11 @@ PRODID:-//UK Beyblade Events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:20261213-bbxc-x-mas-christmas-tournament@ukbeybladeevents.github.io
-DTSTAMP:20261207T110142Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261210T072931Z
+DTSTART:20261213T160000
+DTEND:20261213T200000
 SUMMARY:BBXC X-MAS · Christmas Tournament
-LOCATION:Brighton\, Venue TBC
+LOCATION:Brighton\, Safe Café\, 65 St George's Rd\, Kemptown
 DESCRIPTION:Tickets and details: https://challonge.com/nstg8c5g\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
 URL:https://challonge.com/nstg8c5g
 BEGIN:VALARM
