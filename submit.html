@@ -48,6 +48,7 @@ textarea{min-height:96px;resize:vertical}
 input:focus,textarea:focus{outline:none;border-color:var(--ink)}
 input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:var(--accent)}
 .err{color:var(--accent);font-weight:600;font-size:13px}
+.hint{margin:-6px 0 0;font-size:13px;color:var(--muted)}
 .check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:600}
 .check input{width:22px;min-height:22px;height:22px;padding:0;margin:1px 0 0;flex:none;border-radius:6px;accent-color:var(--accent);-webkit-appearance:checkbox;appearance:auto}
 .go{font:inherit;font-weight:700;font-size:16px;min-height:52px;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);cursor:pointer}
@@ -88,7 +89,9 @@ footer strong{color:var(--ink)}
     </div>
     <label>Venue and address<input name="venue" required placeholder="e.g. The Games Room, 12 High Street"></label>
     <label>Price <small>Entry price, or "Free"</small><input name="price" required placeholder="e.g. £10, £12 on the day"></label>
-    <label>Ticket or sign-up link <small>Challonge, Eventbrite, your shop or your Instagram post</small><input name="link" type="url" inputmode="url" required placeholder="https://"></label>
+    <label>Ticket link <small>Where people pay or book: Eventbrite, Ticket Tailor, your shop…</small><input name="link" type="url" inputmode="url" autocomplete="off" placeholder="https://"></label>
+    <label>Bracket or sign-up link <small>Challonge, start.gg or similar</small><input name="bracket" type="url" inputmode="url" autocomplete="off" placeholder="https://challonge.com/…"></label>
+    <p class="hint">Fill in at least one of these two. No link yet? Paste your Instagram post instead.</p>
     <label>Organiser's Instagram <span class="opt">(optional)</span><input name="ig" autocapitalize="off" autocomplete="off" placeholder="@yourhandle"></label>
     <label>Anything else? <span class="opt">(optional)</span><small>Format, stadium, ranked or not, age groups, cap on players…</small><textarea name="extra" placeholder="e.g. 3on3, BX-10, WBO ranked, under-16s with an adult"></textarea></label>
     <label class="check"><input type="checkbox" name="ok" required><span>I'm the organiser, or I have their permission to share this event.</span></label>
@@ -130,11 +133,14 @@ footer strong{color:var(--ink)}
   function check(){
     [].forEach.call(f.querySelectorAll('[aria-invalid]'),function(e){e.removeAttribute('aria-invalid')});
     err.hidden=true;
-    var order=['name','date','time','city','postcode','venue','price','link'];
+    var order=['name','date','time','city','postcode','venue','price'];
     for(var i=0;i<order.length;i++){var el=f[order[i]];if(!el.value.trim())return bad(el,'Please fill in every box that isn\'t marked optional.')}
     var p=f.date.value.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);
     if(d<today)return bad(f.date,'That date has already passed.');
-    if(!/^https?:\/\/\S+\.\S+/i.test(f.link.value.trim()))return bad(f.link,'Please paste a full link starting with https://');
+    var url=/^https?:\/\/\S+\.\S+/i, L=f.link.value.trim(), B=f.bracket.value.trim();
+    if(!L&&!B)return bad(f.link,'Please add a ticket link or a bracket link (or both).');
+    if(L&&!url.test(L))return bad(f.link,'Please paste a full link starting with https://');
+    if(B&&!url.test(B))return bad(f.bracket,'Please paste a full link starting with https://');
     if(!f.ok.checked){f.ok.focus();err.textContent='Please tick the box to confirm you can share this event.';err.hidden=false;return false}
     return true;
   }
@@ -146,8 +152,9 @@ footer strong{color:var(--ink)}
       'Date: '+niceDate(v('date')),
       'Start: '+niceTime(v('time')),
       'Where: '+v('venue')+', '+v('city')+', '+v('postcode').toUpperCase(),
-      'Price: '+v('price'),
-      'Link: '+v('link')];
+      'Price: '+v('price')];
+    if(v('link'))lines.push('Tickets: '+v('link'));
+    if(v('bracket'))lines.push('Bracket: '+v('bracket'));
     if(ig)lines.push('Organiser: '+ig);
     if(v('extra'))lines.push('Details: '+v('extra').replace(/\s*\n\s*/g,' · '));
     lines.push('(Sent from ukbeybladeevents.github.io/submit)');
