@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261216-purple-beyblade-league-ichi-midweek-3@ukbeybladeevents.github.io
+DTSTAMP:20261214T073053Z
+DTSTART:20261216T170000
+DTEND:20261216T210000
+SUMMARY:Purple Beyblade League · Ichi Midweek 3
+LOCATION:London\, Ichibang TCG\, 198–200 Earls Court Road
+DESCRIPTION:Tickets and details: https://www.instagram.com/purplebeybladeleague/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.instagram.com/purplebeybladeleague/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Purple Beyblade League · Ichi Midweek 3 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
