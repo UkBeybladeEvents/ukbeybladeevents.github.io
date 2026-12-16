@@ -7,13 +7,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:20261216-purple-beyblade-league-ichi-midweek-3@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20261216T170000
 DTEND:20261216T210000
 SUMMARY:Purple Beyblade League · Ichi Midweek 3
 LOCATION:London\, Ichibang TCG\, 198–200 Earls Court Road
-DESCRIPTION:Tickets and details: https://www.instagram.com/purplebeybladeleague/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://www.instagram.com/purplebeybladeleague/
+DESCRIPTION:Tickets and details: https://challonge.com/Midi3\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/Midi3
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -22,7 +22,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219-beyblade-battle-tournament@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20261219T120000
 DTEND:20261219T160000
 SUMMARY:Beyblade Battle Tournament
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-paloma-pandemonium-vol-2@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20261220T140000
 DTEND:20261220T180000
 SUMMARY:Paloma Pandemonium Vol. 2
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-kingofbraves-x-leamington-spa-beyblade@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20261220T133000
 DTEND:20261220T173000
 SUMMARY:KingOfBraves x Leamington Spa Beyblade
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-beybladex-16s-and-under-january@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20270102T103000
 DTEND:20270102T143000
 SUMMARY:BeybladeX 16s and under · January
@@ -82,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-beybladex-january@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20270102T123000
 DTEND:20270102T163000
 SUMMARY:BeybladeX January
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-kids@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20270110T103000
 DTEND:20270110T143000
 SUMMARY:Ultimate Blader Showdown MK · Kids
@@ -112,7 +112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-adults@ukbeybladeevents.github.io
-DTSTAMP:20261214T073053Z
+DTSTAMP:20261216T072520Z
 DTSTART:20270110T130000
 DTEND:20270110T170000
 SUMMARY:Ultimate Blader Showdown MK · Adults
