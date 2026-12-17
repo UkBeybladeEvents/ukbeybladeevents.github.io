@@ -155,6 +155,12 @@ footer strong{color:var(--ink)}
 .hb h3{font-size:15px;margin:14px 0 6px}
 .hb ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .installbtn{font:inherit;font-weight:700;font-size:16px;min-height:48px;padding:0 20px;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);cursor:pointer;margin-bottom:4px}
+.syncpick{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px;margin:4px 0 12px}
+.syncpick select{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:0 14px;min-height:48px;width:100%}
+.syncbtns{display:flex;flex-direction:column;gap:8px}
+.syncbtns .installbtn{display:flex;align-items:center;justify-content:center;text-decoration:none;margin:0}
+.installbtn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.synccopied{margin:8px 0 0;font-size:13px}
 </style>
 </head>
 <body>
@@ -169,6 +175,7 @@ footer strong{color:var(--ink)}
     <p class="lede">Upcoming Beyblade X events across the UK, with a link straight to tickets.</p>
     <a class="submit" href="submit.html"><span class="plus" aria-hidden="true">+</span><span><strong>Running an event?</strong><small>Submit it to get it listed, free</small></span><span class="arr" aria-hidden="true">→</span></a>
     <a class="getapp" id="getapp" href="#help" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 8v6m-3-3 3 3 3-3"/></svg><span>Add the app to your home screen</span></a>
+    <a class="getapp" href="#help-sync"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Sync your region's events to your calendar</span></a>
   </header>
 
   <div class="views" role="group" aria-label="View">
@@ -303,7 +310,7 @@ footer strong{color:var(--ink)}
         <button type="button" id="next" aria-label="Next month">›</button>
       </div>
       <div class="grid" id="grid"></div>
-      <a class="sub" href="webcal://ukbeybladeevents.github.io/cal/all.ics">Subscribe on iPhone: new events appear in your calendar automatically</a>
+      <a class="sub" href="#help-sync" id="synclink">Sync events to your calendar: pick a region and new events appear automatically →</a>
     </div>
     <h3 class="daytitle" id="daytitle"></h3>
     <div class="daylist" id="daylist"></div>
@@ -340,6 +347,38 @@ footer strong{color:var(--ink)}
           <li>Tap <strong>Install app</strong> or <strong>Add to Home screen</strong>.</li>
           <li>Tap <strong>Install</strong> to confirm.</li>
           <li>On a Samsung phone using Samsung Internet: tap the <strong>☰</strong> menu, then <strong>Add page to</strong>, then <strong>Home screen</strong>.</li>
+        </ul>
+      </div>
+    </details>
+    <details id="help-sync">
+      <summary>Sync events to your calendar</summary>
+      <div class="hb">
+        <p>Pick a region and subscribe. Every event we list there appears in your calendar automatically, and new ones are added as we list them, with a reminder the day before.</p>
+        <label class="syncpick"><span>Region</span>
+          <select id="syncreg">
+            <option value="all">All of the UK</option>
+            <option value="scotland">Scotland</option>
+            <option value="north">North (incl. Yorkshire, North West, North East)</option>
+            <option value="midlands">Midlands (East and West)</option>
+            <option value="wales">Wales</option>
+            <option value="east">East of England</option>
+            <option value="london">London</option>
+            <option value="south">South (South East and South West)</option>
+            <option value="northern-ireland">Northern Ireland</option>
+          </select>
+        </label>
+        <div class="syncbtns">
+          <a class="installbtn" id="sync-apple" href="webcal://ukbeybladeevents.github.io/cal/all.ics">iPhone, Mac or Outlook</a>
+          <a class="installbtn alt" id="sync-google" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fukbeybladeevents.github.io%2Fcal%2Fall.ics" target="_blank" rel="noopener">Google Calendar / Android</a>
+          <button class="installbtn alt" id="sync-copy" type="button">Copy calendar link</button>
+        </div>
+        <p class="synccopied" id="sync-copied" hidden>Link copied. Paste it into your calendar app's "Add calendar from URL" option.</p>
+        <h3>How it works</h3>
+        <ul>
+          <li><strong>iPhone:</strong> tap the button, then <strong>Subscribe</strong>, then <strong>Add</strong>.</li>
+          <li><strong>Android or Google:</strong> tap the button, sign in to Google if asked, then tap <strong>Add</strong>. It can take a few hours to show on your phone.</li>
+          <li><strong>Other calendars:</strong> copy the link and use "Add calendar from URL" or "Subscribe".</li>
+          <li>To stop, delete the "UK Beyblade Events" calendar from your calendar app.</li>
         </ul>
       </div>
     </details>
@@ -655,6 +694,32 @@ footer strong{color:var(--ink)}
     det.open=true;
   });
   window.addEventListener('appinstalled',function(){btn.hidden=true;if(get)get.hidden=true});
+})();
+</script>
+<script>
+(function(){
+  var sel=document.getElementById('syncreg'); if(!sel)return;
+  var base='ukbeybladeevents.github.io/cal/';
+  function file(){return sel.value==='all'?'all.ics':'region-'+sel.value+'.ics'}
+  function upd(){
+    var f=file();
+    document.getElementById('sync-apple').href='webcal://'+base+f;
+    document.getElementById('sync-google').href='https://calendar.google.com/calendar/r?cid='+encodeURIComponent('webcal://'+base+f);
+    document.getElementById('sync-copied').hidden=true;
+  }
+  sel.addEventListener('change',upd);
+  // start on the region chosen in the page's region filter, if any
+  var rs=document.getElementById('region');
+  function fromFilter(){if(!rs)return;var t=(rs.value||'').toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
+    for(var i=0;i<sel.options.length;i++)if(sel.options[i].value===t){sel.selectedIndex=i;upd();return}}
+  fromFilter(); if(rs)rs.addEventListener('change',fromFilter);
+  document.getElementById('sync-copy').addEventListener('click',function(){
+    var t='https://'+base+file(), ok=function(){document.getElementById('sync-copied').hidden=false};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,function(){prompt('Copy this link:',t)});else prompt('Copy this link:',t);
+  });
+  [].forEach.call(document.querySelectorAll('a[href="#help-sync"]'),function(link){
+  link.addEventListener('click',function(){var d=document.getElementById('help-sync');d.open=true;setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'start'})},0)})});
+  try{if(location.hash==='#help-sync')document.getElementById('help-sync').open=true}catch(e){}
 })();
 </script>
 </body>
