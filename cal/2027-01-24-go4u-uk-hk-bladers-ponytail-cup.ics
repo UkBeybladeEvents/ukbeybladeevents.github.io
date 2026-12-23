@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270124-go4u-uk-hk-bladers-ponytail-cup@ukbeybladeevents.github.io
+DTSTAMP:20261223T072848Z
+DTSTART:20270124T120000
+DTEND:20270124T160000
+SUMMARY:GO4U × UK HK Bladers · Ponytail Cup
+LOCATION:Nottingham\, Sushimania\, Chapel Bar
+DESCRIPTION:Tickets and details: https://www.instagram.com/go4u.arena/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.instagram.com/go4u.arena/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:GO4U × UK HK Bladers · Ponytail Cup tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
