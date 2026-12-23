@@ -6,8 +6,23 @@ X-WR-CALNAME:UK Beyblade Events
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:20261223-ichi-midweek-4-colourful@ukbeybladeevents.github.io
+DTSTAMP:20261223T072607Z
+DTSTART:20261223T170000
+DTEND:20261223T210000
+SUMMARY:Ichi Midweek 4: Colourful
+LOCATION:London\, Ichibang TCG\, 198–200 Earls Court Road
+DESCRIPTION:Tickets and details: https://challonge.com/Purplichicolour\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/Purplichicolour
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Ichi Midweek 4: Colourful tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:20270102-beybladex-16s-and-under-january@ukbeybladeevents.github.io
-DTSTAMP:20261221T072450Z
+DTSTAMP:20261223T072607Z
 DTSTART:20270102T103000
 DTEND:20270102T143000
 SUMMARY:BeybladeX 16s and under · January
@@ -22,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-beybladex-january@ukbeybladeevents.github.io
-DTSTAMP:20261221T072450Z
+DTSTAMP:20261223T072607Z
 DTSTART:20270102T123000
 DTEND:20270102T163000
 SUMMARY:BeybladeX January
@@ -37,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-kids@ukbeybladeevents.github.io
-DTSTAMP:20261221T072450Z
+DTSTAMP:20261223T072607Z
 DTSTART:20270110T103000
 DTEND:20270110T143000
 SUMMARY:Ultimate Blader Showdown MK · Kids
@@ -52,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-adults@ukbeybladeevents.github.io
-DTSTAMP:20261221T072450Z
+DTSTAMP:20261223T072607Z
 DTSTART:20270110T130000
 DTEND:20270110T170000
 SUMMARY:Ultimate Blader Showdown MK · Adults
