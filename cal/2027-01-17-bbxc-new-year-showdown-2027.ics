@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270117-bbxc-new-year-showdown-2027@ukbeybladeevents.github.io
+DTSTAMP:20261224T072715Z
+DTSTART:20270117T143000
+DTEND:20270117T183000
+SUMMARY:BBXC New Year Showdown 2027
+LOCATION:Brighton\, Fitzherbert Community Hub\, 2 Bristol Road
+DESCRIPTION:Tickets and details: https://challonge.com/cfbd34ni\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/cfbd34ni
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:BBXC New Year Showdown 2027 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-kids@ukbeybladeevents.github.io
-DTSTAMP:20261223T072848Z
+DTSTAMP:20261224T072715Z
 DTSTART:20270110T103000
 DTEND:20270110T143000
 SUMMARY:Ultimate Blader Showdown MK · Kids
@@ -22,7 +22,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-adults@ukbeybladeevents.github.io
-DTSTAMP:20261223T072848Z
+DTSTAMP:20261224T072715Z
 DTSTART:20270110T130000
 DTEND:20270110T170000
 SUMMARY:Ultimate Blader Showdown MK · Adults
@@ -33,6 +33,21 @@ BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
 DESCRIPTION:Ultimate Blader Showdown MK · Adults tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-bbxc-new-year-showdown-2027@ukbeybladeevents.github.io
+DTSTAMP:20261224T072715Z
+DTSTART:20270117T143000
+DTEND:20270117T183000
+SUMMARY:BBXC New Year Showdown 2027
+LOCATION:Brighton\, Fitzherbert Community Hub\, 2 Bristol Road
+DESCRIPTION:Tickets and details: https://challonge.com/cfbd34ni\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/cfbd34ni
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:BBXC New Year Showdown 2027 tomorrow
 END:VALARM
 END:VEVENT
 END:VCALENDAR
