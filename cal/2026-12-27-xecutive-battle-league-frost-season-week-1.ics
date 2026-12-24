@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261227-xecutive-battle-league-frost-season-week-1@ukbeybladeevents.github.io
+DTSTAMP:20261224T073226Z
+DTSTART:20261227T133000
+DTEND:20261227T173000
+SUMMARY:Xecutive Battle League · Frost Season Week 1
+LOCATION:London\, Paloma Chelsea\, 92b Old Brompton Rd\, South Kensington
+DESCRIPTION:Tickets and details: https://www.beybladex.london/store/prod_8408531-Frost-Season-Week-1-271226.html\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.beybladex.london/store/prod_8408531-Frost-Season-Week-1-271226.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Xecutive Battle League · Frost Season Week 1 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
