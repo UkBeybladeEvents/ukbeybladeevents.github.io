@@ -6,8 +6,23 @@ X-WR-CALNAME:UK Beyblade Events · South
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:20270110-beyblade-battle-stevenage-ranked-tournament@ukbeybladeevents.github.io
+DTSTAMP:20261226T122731Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Beyblade Battle · Stevenage Ranked Tournament
+LOCATION:Stevenage\, Venue TBC
+DESCRIPTION:Tickets and details: https://www.beybladebattle.net/events\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.beybladebattle.net/events
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Beyblade Battle · Stevenage Ranked Tournament tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-kids@ukbeybladeevents.github.io
-DTSTAMP:20261225T173654Z
+DTSTAMP:20261226T122731Z
 DTSTART:20270110T103000
 DTEND:20270110T143000
 SUMMARY:Ultimate Blader Showdown MK · Kids
@@ -22,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270110-ultimate-blader-showdown-mk-adults@ukbeybladeevents.github.io
-DTSTAMP:20261225T173654Z
+DTSTAMP:20261226T122731Z
 DTSTART:20270110T130000
 DTEND:20270110T170000
 SUMMARY:Ultimate Blader Showdown MK · Adults
@@ -37,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-bbxc-new-year-showdown-2027@ukbeybladeevents.github.io
-DTSTAMP:20261225T173654Z
+DTSTAMP:20261226T122731Z
 DTSTART:20270117T143000
 DTEND:20270117T183000
 SUMMARY:BBXC New Year Showdown 2027
@@ -52,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270117-bsl-bournemouth-starting-strong-s1e1@ukbeybladeevents.github.io
-DTSTAMP:20261225T173654Z
+DTSTAMP:20261226T122731Z
 DTSTART:20270117T110000
 DTEND:20270117T150000
 SUMMARY:BSL Bournemouth · Starting Strong S1E1
