@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270103-bbxc-new-year-casual-meetup@ukbeybladeevents.github.io
+DTSTAMP:20261227T081657Z
+DTSTART:20270103T160000
+DTEND:20270103T200000
+SUMMARY:BBXC New Year Casual Meetup
+LOCATION:Brighton\, Safe Café\, 65 St George's Rd\, Kemptown
+DESCRIPTION:Tickets and details: https://www.instagram.com/brightonbeybladexcommunity/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.instagram.com/brightonbeybladexcommunity/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:BBXC New Year Casual Meetup tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
