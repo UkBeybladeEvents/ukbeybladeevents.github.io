@@ -5,4 +5,34 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:UK Beyblade Events · North
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:20270109-newcastle-infernos-new-year-new-beys@ukbeybladeevents.github.io
+DTSTAMP:20261228T072734Z
+DTSTART:20270109T133000
+DTEND:20270109T173000
+SUMMARY:Newcastle Infernos · New Year\, New Beys
+LOCATION:Newcastle\, Northern Alliance Games\, Hoults Yard\, Walker Rd
+DESCRIPTION:Tickets and details: https://challonge.com/pbm6n1xh\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/pbm6n1xh
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Newcastle Infernos · New Year\, New Beys tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-steel-city-spinners-under-16s-episode-3@ukbeybladeevents.github.io
+DTSTAMP:20261228T072734Z
+DTSTART:20270110T120000
+DTEND:20270110T160000
+SUMMARY:Steel City Spinners · Under 16s Episode 3
+LOCATION:Sheffield\, Venue TBC
+DESCRIPTION:Tickets and details: https://challonge.com/5osa62bi\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/5osa62bi
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Steel City Spinners · Under 16s Episode 3 tomorrow
+END:VALARM
+END:VEVENT
 END:VCALENDAR

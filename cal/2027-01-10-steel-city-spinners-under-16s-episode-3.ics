@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-steel-city-spinners-under-16s-episode-3@ukbeybladeevents.github.io
+DTSTAMP:20261228T072734Z
+DTSTART:20270110T120000
+DTEND:20270110T160000
+SUMMARY:Steel City Spinners · Under 16s Episode 3
+LOCATION:Sheffield\, Venue TBC
+DESCRIPTION:Tickets and details: https://challonge.com/5osa62bi\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/5osa62bi
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Steel City Spinners · Under 16s Episode 3 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

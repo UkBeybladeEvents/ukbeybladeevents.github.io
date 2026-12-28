@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270109-newcastle-infernos-new-year-new-beys@ukbeybladeevents.github.io
+DTSTAMP:20261228T072734Z
+DTSTART:20270109T133000
+DTEND:20270109T173000
+SUMMARY:Newcastle Infernos · New Year\, New Beys
+LOCATION:Newcastle\, Northern Alliance Games\, Hoults Yard\, Walker Rd
+DESCRIPTION:Tickets and details: https://challonge.com/pbm6n1xh\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/pbm6n1xh
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Newcastle Infernos · New Year\, New Beys tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
