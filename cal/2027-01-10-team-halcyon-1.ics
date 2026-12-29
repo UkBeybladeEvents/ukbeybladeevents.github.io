@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270110-team-halcyon-1@ukbeybladeevents.github.io
+DTSTAMP:20261229T085714Z
+DTSTART:20270110T120000
+DTEND:20270110T160000
+SUMMARY:Team Halcyon #1
+LOCATION:Hull\, Hull Pops\, Priory Tec Park\, Saxon Way\, Hessle
+DESCRIPTION:Tickets and details: https://challonge.com/tournaments/signup/mjroCQBAS0\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/tournaments/signup/mjroCQBAS0
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Team Halcyon #1 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
