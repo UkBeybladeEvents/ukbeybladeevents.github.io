@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270108-steel-city-spinners-under-35g@ukbeybladeevents.github.io
+DTSTAMP:20261231T073251Z
+DTSTART:20270108T190000
+DTEND:20270108T230000
+SUMMARY:Steel City Spinners · Under 35g
+LOCATION:Sheffield\, Venue TBC
+DESCRIPTION:Tickets and details: https://challonge.com/2pw7bujd\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://challonge.com/2pw7bujd
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Steel City Spinners · Under 35g tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

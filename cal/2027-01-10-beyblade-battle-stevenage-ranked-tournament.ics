@@ -4,13 +4,13 @@ PRODID:-//UK Beyblade Events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:20270110-beyblade-battle-stevenage-ranked-tournament@ukbeybladeevents.github.io
-DTSTAMP:20261230T094822Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTAMP:20261231T073251Z
+DTSTART:20270110T103000
+DTEND:20270110T143000
 SUMMARY:Beyblade Battle · Stevenage Ranked Tournament
-LOCATION:Stevenage\, Venue TBC
-DESCRIPTION:Tickets and details: https://www.beybladebattle.net/events\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
-URL:https://www.beybladebattle.net/events
+LOCATION:Stevenage\, Lost Ark Games\, 29 Market Place
+DESCRIPTION:Tickets and details: https://www.eventbrite.co.uk/e/beyblade-battle-tournament-stevenage-tickets-2008219310016\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.eventbrite.co.uk/e/beyblade-battle-tournament-stevenage-tickets-2008219310016
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
