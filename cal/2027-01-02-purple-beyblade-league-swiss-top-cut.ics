@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK Beyblade Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270102-purple-beyblade-league-swiss-top-cut@ukbeybladeevents.github.io
+DTSTAMP:20270102T104837Z
+DTSTART:20270102T130000
+DTEND:20270102T170000
+SUMMARY:Purple Beyblade League · Swiss + Top Cut
+LOCATION:London\, Ichibang TCG\, 198–200 Earls Court Road
+DESCRIPTION:Tickets and details: https://www.instagram.com/purplebeybladeleague/\nEnd time is a guess. Check the organiser's page.\nListed by UK Beyblade Events
+URL:https://www.instagram.com/purplebeybladeleague/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Purple Beyblade League · Swiss + Top Cut tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
